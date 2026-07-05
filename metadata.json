@@ -1,0 +1,6 @@
+{
+  "name": "Career OS",
+  "description": "An AI-powered resume, job tracking, and interview preparation platform for students and early-career developers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
